@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://neuralchemy-arcane.github.io/japanjourney/sitemap.xml

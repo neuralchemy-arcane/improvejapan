@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#DC2626" />
+  <title>Nihongo Master - 52-Week Japanese Mastery</title>
+  <script>
+    const path = window.location.pathname;
+    const repo = '/japanjourney';
+    if (path.startsWith(repo) && path !== repo + '/') {
+      const redirectPath = path.slice(repo.length) || '/';
+      const search = window.location.search;
+      const hash = window.location.hash;
+      sessionStorage.setItem('__spa_redirect', redirectPath + search + hash);
+      window.location.replace(repo + '/');
+    }
+  </script>
+</head>
+<body>
+  <p>Redirecting...</p>
+</body>
+</html>
